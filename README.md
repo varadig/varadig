@@ -23,6 +23,8 @@ The production code of these games is closed source; the projects below are my o
 - **[NatiWii](https://github.com/varadig/NatiWii)** — Adobe AIR native extension for the Nintendo Wiimote (C, wiiuse).
 - **[GotoCore for Unity](https://github.com/varadig/GotoCoreCSharp)** — my message-driven MVC framework, rebuilt as a Unity package: typed message bus, commands, observable models, controllers and views, with optional VContainer DI. The 2017 original also has [TypeScript](https://github.com/varadig/GotoCoreTS), [Swift](https://github.com/varadig/GotoCoreSwift) and [ActionScript 3](https://github.com/varadig/GotoCoreAS3) ports.
 
+- **[jobwatch](https://github.com/varadig/jobwatch)** — a self-hosted job watcher: scores postings from several sources against your keywords, sends push/e-mail alerts, and generates tailored CVs and cover letters with the Claude API (Python).
+
 ### 🕹️ Games I made in my own time
 
 - **[Moonshard](https://github.com/varadig/blockbuster)** — fast-paced side-scrolling 2D platformer with bosses, missions and a global leaderboard (Haxe, HaxeFlixel, HTML5). [Play on itch.io](https://varadig.itch.io/moonshard)
